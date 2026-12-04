@@ -113,7 +113,7 @@ int main() {
 }
 ```
 
-`std::unique` only removes _adjacent_ duplicates, which is why we sort first. If you need to preserve the original order, keep a `std::set` of values you've already seen and copy each new value into a result vector.
+`std::unique` only removes _adjacent_ duplicates, which is why we sort first. If you need to preserve the original order, keep a `std::set` of values you've already seen and copy each new value into a result vector. Both methods, with code for keeping the order, are in [how to remove duplicates from a vector](/posts/cpp-remove-duplicates-from-vector/).
 
 ---
 

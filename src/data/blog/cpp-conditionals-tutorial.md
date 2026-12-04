@@ -430,4 +430,5 @@ Conditionals let your program make decisions. `if/else` handles true/false branc
 - [Fix 'expected an expression'](/posts/cpp-expected-an-expression/) — what `=>` instead of `>=` does in Visual Studio.
 - [Fix `expected a ')'`](/posts/cpp-expected-closing-parenthesis/) — a condition missing its bracket or its `&&`.
 - [Fix `expected a '('`](/posts/cpp-expected-an-opening-parenthesis/) — `if x > 5` without brackets.
+- [Fix 'expected a statement'](/posts/cpp-expected-a-statement/) — an `else` that lost its `if`.
 - [C++ Functions Tutorial: How to Write and Use Functions](/posts/cpp-functions-tutorial/) — wrap conditional logic in functions to keep code clean and reusable.
