@@ -1,10 +1,13 @@
 ---
 title: "C++ float vs double: Which One Should You Use?"
 description: "C++ float vs double explained: float uses 4 bytes and ~7 digits, double uses 8 bytes and ~15. Learn which to pick and why double is the safer default."
+modDatetime: 2026-12-04T00:00:00Z
 pubDatetime: 2026-07-29T00:00:00Z
 author: "Sahil"
 tags: ["C++", "beginner", "data-types", "tutorial"]
 faqSchema:
+  - question: "Is float vs double the same in C?"
+    answer: "Yes. On common compilers float is 4 bytes and double is 8 bytes in C as well, with the same precision. The one C-specific trap is scanf: read a float with %f and a double with %lf. printf uses %f for both."
   - question: "What is the difference between float and double in C++?"
     answer: "A float is a 32-bit floating-point number using 4 bytes with about 7 decimal digits of precision. A double is a 64-bit number using 8 bytes with about 15 digits. Double is more precise but uses twice the memory."
   - question: "Should I use float or double in C++?"
@@ -119,6 +122,36 @@ double a = sin(1.5);    // trig functions return double
 ```
 
 If you feed these functions a `float`, the value gets promoted to `double` anyway, the calculation runs in double, and then you'd narrow it back. Starting with `double` avoids the round trip and the precision loss that comes with it.
+
+---
+
+## float vs double in C
+
+Everything above applies to C too: the types are the same size and precision. Here's the same comparison as a C program, compiled as C17:
+
+```c
+#include <float.h>
+#include <stdio.h>
+
+int main(void) {
+    float f = 1.0f / 3.0f;
+    double d = 1.0 / 3.0;
+
+    printf("float:  %zu bytes, %.20f\n", sizeof(float), f);
+    printf("double: %zu bytes, %.20f\n", sizeof(double), d);
+    printf("digits: %d vs %d\n", FLT_DIG, DBL_DIG);
+}
+```
+
+```
+float:  4 bytes, 0.33333334326744079590
+double: 8 bytes, 0.33333333333333331483
+digits: 6 vs 15
+```
+
+`FLT_DIG` and `DBL_DIG` are the number of decimal digits each type is guaranteed to keep exactly. The float goes wrong after about seven digits; the double holds out to about sixteen.
+
+The one C-specific trap is `scanf`: read a `float` with `%f` and a `double` with `%lf`. (`printf` takes `%f` for both, because a `float` is converted to `double` when passed to it.)
 
 ---
 

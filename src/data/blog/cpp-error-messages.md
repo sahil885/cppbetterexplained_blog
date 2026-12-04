@@ -340,6 +340,7 @@ Another way a program can stop at runtime is `terminate called after throwing an
 | `expected a file name` (Visual Studio) | `#include iostream` without `< >` ([full fix](/posts/cpp-expected-a-file-name/)) |
 | `expected a '('` (Visual Studio) | `if`, `while`, `for` or `switch` without brackets ([full fix](/posts/cpp-expected-an-opening-parenthesis/)) |
 | `expected a '{'` (Visual Studio) | A function, namespace or `try` without its braces ([full fix](/posts/cpp-expected-an-opening-brace/)) |
+| `expected a statement` (Visual Studio) | An `else` cut off from its `if` by a stray `;` or missing braces ([full fix](/posts/cpp-expected-a-statement/)) |
 | `expected a ':'` (Visual Studio) | `case 1;`, `default;` or `public` without a colon ([full fix](/posts/cpp-expected-a-colon/)) |
 | `does not name a type` | A type used before it's declared, or code outside a function ([full fix](/posts/cpp-does-not-name-a-type/)) |
 | `stray '\342' in program` | Curly quotes or dashes pasted into code ([full fix](/posts/cpp-stray-in-program/)) |
@@ -390,6 +391,7 @@ Another way a program can stop at runtime is `terminate called after throwing an
 - [Fix `expected a '('`](/posts/cpp-expected-an-opening-parenthesis/) — a condition without brackets.
 - [Fix `expected a '{'`](/posts/cpp-expected-an-opening-brace/) — a missing opening brace.
 - [Fix `expected a ':'`](/posts/cpp-expected-a-colon/) — a semicolon where a colon belongs.
+- [Fix 'expected a statement'](/posts/cpp-expected-a-statement/) — an else without its if.
 
 ---
 

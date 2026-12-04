@@ -193,6 +193,7 @@ If you would rather understand strings and the STL than look up one function at 
 
 ## Related Articles
 
+- [C++ string find()](/posts/cpp-string-find/) — finding the text before you replace it.
 - [How to Remove a Character from a String in C++](/posts/cpp-remove-char-string/) — erase by index, by value, or by rule.
 - [How to Trim Whitespace from a String in C++](/posts/cpp-trim-string/) — clean up input before replacing in it.
 - [How to Check if a String Contains a Substring](/posts/cpp-string-contains-substring/) — the find() call this builds on.

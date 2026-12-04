@@ -1,7 +1,7 @@
 ---
 title: "C++ Check if String Contains Substring (find and contains)"
 description: "Learn how to check if a string contains a substring in C++ using find(), the C++23 contains() method, and a case-insensitive approach, with clear examples."
-modDatetime: 2026-09-11T00:00:00Z
+modDatetime: 2026-12-04T00:00:00Z
 pubDatetime: 2026-06-09T00:00:00Z
 author: "Sahil"
 tags: ["C++", "beginner", "strings", "tutorial"]
@@ -62,6 +62,31 @@ if (pos != std::string::npos) {
 Here `find` locates the `=`, and `substr` grabs everything after it. This pairs naturally with splitting and parsing tasks.
 
 <!-- book-cta topic="containers" placement="mid_article" -->
+
+---
+
+## Check if a String Contains a Character
+
+`find` takes a single character too, in single quotes:
+
+```cpp
+#include <iostream>
+#include <string>
+
+int main() {
+    std::string email = "sam@example.com";
+
+    if (email.find('@') != std::string::npos) {
+        std::cout << "Has an @\n";
+    }
+}
+```
+
+```
+Has an @
+```
+
+For everything else `find` can do, such as searching from a position, finding every match, `rfind` and `find_first_of`, see the full guide to [C++ string find()](/posts/cpp-string-find/).
 
 ---
 

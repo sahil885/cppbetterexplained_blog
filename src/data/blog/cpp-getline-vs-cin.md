@@ -1,12 +1,15 @@
 ---
 title: "cin vs getline in C++: Why getline Gets Skipped"
 description: "Why does getline get skipped after cin >>? Learn the difference between cin extraction and getline, what the leftover newline does, and how to fix it for good."
+modDatetime: 2026-12-04T00:00:00Z
 pubDatetime: 2026-09-18T00:00:00Z
 author: "Sahil"
 tags: ["C++", "input", "beginner", "tutorial"]
 draft: false
 featured: false
 faqSchema:
+  - question: "What is the difference between cin.get and cin.getline?"
+    answer: "Both read a line into a char array. cin.getline reads up to the newline and removes it from the input. cin.get stops at the newline but leaves it there, so a second cin.get immediately reads an empty line. For std::string, use std::getline instead of either."
   - question: "Why does getline get skipped after cin?"
     answer: "Because cin >> leaves the newline character in the input buffer. The next getline sees that newline immediately, reads an empty string and returns without waiting for the user. Calling cin.ignore() before the getline fixes it."
   - question: "What is the difference between cin and getline in C++?"
@@ -122,6 +125,37 @@ int main() {
 ```
 
 Every read consumes a full line including its newline, so nothing is ever left behind. Parse numbers afterwards with `stoi` or `stringstream`. This is the approach I would recommend in any program that reads more than one value — and it pairs naturally with [proper input validation](/posts/cpp-input-validation/).
+
+## cin.get vs cin.getline
+
+These two read into a **char array** rather than a `std::string`, and they differ in one detail: what happens to the newline.
+
+```cpp
+#include <iostream>
+
+int main() {
+    char first[20];
+    char second[20];
+
+    std::cin.get(first, 20);
+    std::cin.get(second, 20);
+    std::cout << "[" << first << "] [" << second << "]\n";
+}
+```
+
+Typing `Sam Lee`, Enter, `Ada`, Enter gives:
+
+```
+[Sam Lee] []
+```
+
+`cin.get` stops **at** the newline and leaves it in the buffer, so the second `cin.get` finds it straight away and reads an empty line, the same trap as `cin >>` followed by `getline`. Swap both calls for `cin.getline`, which removes the newline, and you get:
+
+```
+[Sam Lee] [Ada]
+```
+
+With `std::string`, which is what you should normally use, the equivalent is `std::getline(std::cin, name)`. See [string vs char array](/posts/cpp-string-vs-char-array/) for why.
 
 ## When to Use Each
 
