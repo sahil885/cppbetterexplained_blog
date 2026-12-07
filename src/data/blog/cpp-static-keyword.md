@@ -216,6 +216,7 @@ The underlying theme: `static` either **extends the lifetime** (local variables,
 - [C++ Functions Tutorial](/posts/cpp-functions-tutorial/) — local variables and scope
 - [C++ Namespace Tutorial](/posts/cpp-namespace-tutorial/) — anonymous namespaces as an alternative to file-scope static
 - [OOP in C++](/posts/oop-in-cpp/) — static members in the context of OOP
+- [How to Fix LNK2019 and LNK2001](/posts/cpp-lnk2019-unresolved-external-symbol/) — what happens when a static member is never defined
 
 ---
 

@@ -242,6 +242,7 @@ You get a global's lifetime with a local's visibility — often exactly what som
 - [C++ Scope Resolution Operator](/posts/cpp-scope-resolution-operator/)
 - [const vs constexpr in C++](/posts/cpp-const-vs-constexpr/)
 - [Fix 'was not declared in this scope'](/posts/cpp-not-declared-in-this-scope/) — the six usual causes.
+- [Fix 'identifier is undefined' in Visual Studio](/posts/cpp-identifier-is-undefined/) — the same mistake, Visual Studio's wording.
 
 ---
 

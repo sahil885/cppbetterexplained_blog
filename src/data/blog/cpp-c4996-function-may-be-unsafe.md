@@ -257,6 +257,7 @@ For other common messages, see [C++ error messages explained](/posts/cpp-error-m
 
 ## Related Articles
 
+- [How to Fix C4700 'uninitialized local variable used'](/posts/cpp-uninitialized-local-variable-used/) — another warning SDL checks turn into an error.
 - [C++ Error Messages Explained](/posts/cpp-error-messages/) — the most common errors and what they mean.
 - [C++ string vs char Array](/posts/cpp-string-vs-char-array/) — why std::string avoids buffer overruns.
 - [File Handling in C++](/posts/cpp-file-handling/) — reading and writing files with streams.

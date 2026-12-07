@@ -293,6 +293,8 @@ Fix: always initialise your variables:
 int x = 0;
 ```
 
+In Visual Studio this is `C4700: uninitialized local variable 'x' used`, an error in new projects. Full guide: [how to fix C4700](/posts/cpp-uninitialized-local-variable-used/).
+
 ---
 
 ## Template Error Walls
@@ -329,6 +331,8 @@ Another way a program can stop at runtime is `terminate called after throwing an
 |--------------|-------------|
 | `was not declared in this scope` | Missing `#include`, typo, or wrong scope ([full fix](/posts/cpp-not-declared-in-this-scope/)) |
 | `undefined reference to` | Linker can't find implementation ([full fix](/posts/undefined-reference-linker-errors-cpp/)) |
+| `LNK2019: unresolved external symbol` (Visual Studio) | The same, in Visual Studio ([full fix](/posts/cpp-lnk2019-unresolved-external-symbol/)) |
+| `identifier "x" is undefined` (Visual Studio) | A typo, missing `std::` or `#include`, or wrong scope ([full fix](/posts/cpp-identifier-is-undefined/)) |
 | `no matching function for call to` | Wrong argument types/count ([full fix](/posts/cpp-no-matching-function-for-call/)) |
 | `expected ';' before` | Missing semicolon on previous line ([full fix](/posts/cpp-expected-semicolon/)) |
 | `expected primary-expression before` | A type or empty `[]` where a value belongs ([full fix](/posts/cpp-expected-primary-expression/)) |
@@ -353,7 +357,7 @@ Another way a program can stop at runtime is `terminate called after throwing an
 | `cannot convert` / `invalid conversion from` | The wrong type, such as text in double quotes for a `char` ([full fix](/posts/cpp-invalid-conversion/)) |
 | `redefinition of` | Defined twice, missing include guards |
 | `control reaches end of non-void function` | Missing return in some code path |
-| `use of uninitialized variable` | Variable used before assignment |
+| `use of uninitialized variable` / `C4700` (Visual Studio) | Variable used before assignment ([full fix](/posts/cpp-uninitialized-local-variable-used/)) |
 | Segmentation fault | Bad memory access at runtime ([full fix](/posts/cpp-segmentation-fault/)) |
 | `vector subscript out of range` | Index past the end of a vector ([full fix](/posts/cpp-vector-subscript-out-of-range/)) |
 | `terminate called after throwing an instance of` | An exception that nothing caught ([full fix](/posts/cpp-terminate-called-after-throwing/)) |
@@ -392,6 +396,9 @@ Another way a program can stop at runtime is `terminate called after throwing an
 - [Fix `expected a '{'`](/posts/cpp-expected-an-opening-brace/) — a missing opening brace.
 - [Fix `expected a ':'`](/posts/cpp-expected-a-colon/) — a semicolon where a colon belongs.
 - [Fix 'expected a statement'](/posts/cpp-expected-a-statement/) — an else without its if.
+- [Fix 'identifier is undefined'](/posts/cpp-identifier-is-undefined/) — Visual Studio can't find a name.
+- [Fix LNK2019 unresolved external symbol](/posts/cpp-lnk2019-unresolved-external-symbol/) — Visual Studio's linker error.
+- [Fix C4700 uninitialized local variable used](/posts/cpp-uninitialized-local-variable-used/) — reading a variable before setting it.
 
 ---
 

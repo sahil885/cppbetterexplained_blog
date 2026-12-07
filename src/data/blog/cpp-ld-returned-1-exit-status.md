@@ -71,6 +71,8 @@ MSVC:   error LNK2019: unresolved external symbol "int __cdecl add(int,int)" (?a
         fatal error LNK1120: 1 unresolved externals
 ```
 
+(Using Visual Studio? See [how to fix LNK2019](/posts/cpp-lnk2019-unresolved-external-symbol/).)
+
 The line `int add(int a, int b);` promises that `add` exists, so the compiler is happy. But there's no body anywhere, so the linker has nothing to connect the call to.
 
 **Fix:** write the function's body:

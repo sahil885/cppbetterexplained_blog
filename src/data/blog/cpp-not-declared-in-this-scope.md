@@ -33,6 +33,7 @@ The same error under other compilers:
 | GCC (g++) | `'x' was not declared in this scope` |
 | Clang | `use of undeclared identifier 'x'` |
 | Visual Studio | `C2065: 'x': undeclared identifier` / `C3861: identifier not found` |
+| Visual Studio editor (red squiggle) | `identifier "x" is undefined` ([Visual Studio guide](/posts/cpp-identifier-is-undefined/)) |
 
 <!-- optin-quick error="was not declared in this scope" -->
 
