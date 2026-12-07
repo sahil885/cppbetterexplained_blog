@@ -1,6 +1,7 @@
 ---
-title: "INT_MAX and INT_MIN in C++: The Maximum and Minimum int Value"
-description: "The maximum value of an int in C++ is 2147483647 and the minimum is -2147483648. How to get them with INT_MAX, INT_MIN and numeric_limits, plus overflow traps."
+title: "C++ int Max Value: INT_MAX (2147483647) and INT_MIN"
+description: "The max value of an int in C++ is 2147483647 (INT_MAX) and the min is -2147483648 (INT_MIN). How to get them with <climits> or numeric_limits."
+modDatetime: 2026-12-07T00:00:00Z
 pubDatetime: 2026-09-18T00:00:00Z
 author: "Sahil"
 tags: ["C++", "data-types", "beginner", "tutorial"]
@@ -17,7 +18,7 @@ faqSchema:
     answer: "Signed integer overflow is undefined behaviour. In practice the value usually wraps around to INT_MIN, but the compiler is allowed to assume overflow never happens and optimise accordingly, which can produce surprising results. Check before adding rather than after."
 ---
 
-# INT_MAX and INT_MIN in C++
+# C++ int Max Value: INT_MAX and INT_MIN
 
 **Short answer:**
 

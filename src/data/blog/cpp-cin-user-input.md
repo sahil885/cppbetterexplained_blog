@@ -1,7 +1,7 @@
 ---
-title: "C++ User Input: How to Use cin to Read Input"
-description: "Learn how to get user input in C++ using cin. Covers reading integers, strings, multiple values, input validation, and getline with clear beginner examples."
-modDatetime: 2026-09-11T00:00:00Z
+title: "C++ User Input with cin: How to Take Input in C++"
+description: "How to take user input in C++ with cin: read numbers, words and whole lines with getline, several values at once, and stop bad input breaking your program."
+modDatetime: 2026-12-07T00:00:00Z
 pubDatetime: 2026-05-14T00:00:00Z
 author: "Sahil"
 tags: ["C++", "beginner", "input", "tutorial"]
@@ -16,7 +16,9 @@ draft: false
 featured: false
 ---
 
-# C++ User Input: How to Use cin to Read Input
+# C++ User Input: How to Take Input with cin
+
+**Short answer:** declare a variable, then read into it with `std::cin >>`: `int age; std::cin >> age;`. For a whole line of text, such as a full name, use `std::getline(std::cin, name)` instead. The rest of this guide covers both, plus what to do when the input is wrong.
 
 Most programs are more useful when they can respond to the person running them. A calculator that only adds 5 + 3 is a bit pointless — you want to tell it what numbers to add. That's where user input comes in.
 

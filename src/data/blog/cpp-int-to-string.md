@@ -1,6 +1,7 @@
 ---
-title: "C++ Convert int to string (and string to int): Complete Guide"
-description: "Learn how to convert between int and string in C++. Covers to_string(), stoi(), stol(), stod(), stringstream, and common mistakes with clear examples."
+title: "C++ int to string: How to Convert int to string (to_string)"
+description: "Convert int to string in C++ in one line with std::to_string: std::string s = std::to_string(42);. Plus string to int with stoi, and common mistakes."
+modDatetime: 2026-12-07T00:00:00Z
 pubDatetime: 2026-05-14T00:00:00Z
 author: "Sahil"
 tags: ["C++", "beginner", "strings", "tutorial"]
@@ -15,7 +16,9 @@ draft: false
 featured: false
 ---
 
-# C++ Convert int to string (and string to int): Complete Guide
+# C++ int to string: How to Convert an int to a string
+
+**Short answer:** use `std::to_string` from `<string>`: `std::string text = std::to_string(42);` gives `"42"`. To go the other way, string to int, use `std::stoi("42")`. Both are covered below, along with formatting and the mistakes to avoid.
 
 Type conversions between numbers and strings are something you'll do constantly in C++. You read a number from user input (which arrives as text), you build a filename with a number in it, you display a formatted message combining words and values. All of these require converting between `int` (or `double`) and `string`.
 

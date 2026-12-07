@@ -1,6 +1,7 @@
 ---
-title: "How to Fix Expected ';' Errors in C++"
-description: "Fix expected ';' before, expected a ';' and expected ';' after class definition errors in C++. Every usual cause, with code, for GCC, Clang and Visual Studio."
+title: "C++ Expected a ';' Error: How to Fix It (Visual Studio, GCC)"
+description: "Fix the C++ expected a ';' error in Visual Studio and expected ';' before in GCC: missing semicolons, missing braces, classes, enums and do-while loops."
+modDatetime: 2026-12-07T00:00:00Z
 pubDatetime: 2026-10-11T00:00:00Z
 author: "Sahil"
 tags: ["C++", "beginner", "errors", "debugging"]
@@ -18,7 +19,7 @@ faqSchema:
     answer: "The compiler only knows a semicolon is missing when it reaches the next token, which is often on the following line. Check the end of the line above the one reported, and fix the first error before the others, because one missing semicolon can trigger several follow-on errors."
 ---
 
-# How to Fix "expected ‘;’" Errors in C++
+# C++ "expected a ‘;’" Error: How to Fix It
 
 **Short answer:** the compiler reached a point where a statement should already have ended, and there was no semicolon. Look at the **end of the line above** the error first — that's where the `;` is missing most of the time. In Visual Studio the same error reads `expected a ';'`, and if no semicolon is missing there, you're probably missing a closing `}`.
 
