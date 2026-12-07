@@ -1,6 +1,7 @@
 ---
-title: "C++ Increment and Decrement Operators: ++i vs i++ Explained"
-description: "Understand the C++ increment and decrement operators. Learn the real difference between ++i and i++, pre vs post, and which one to use inside your loops."
+title: "++i vs i++ in C++: Pre-Increment vs Post-Increment Explained"
+description: "++i adds 1 and gives you the new value; i++ adds 1 and gives you the old one. The difference in C++, when it matters, and which to use in a for loop."
+modDatetime: 2026-12-07T00:00:00Z
 pubDatetime: 2026-07-06T00:00:00Z
 author: "Sahil"
 tags: ["C++", "beginner", "operators", "tutorial"]
@@ -15,7 +16,7 @@ draft: false
 featured: false
 ---
 
-# C++ Increment and Decrement Operators
+# ++i vs i++ in C++: Increment and Decrement Operators
 
 The `++` and `--` operators are everywhere in C++ — especially in loops. They look simple, but the difference between `++i` and `i++` trips up almost every beginner. Let's make it crystal clear.
 

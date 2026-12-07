@@ -428,6 +428,7 @@ For most code, you don't need to write your own move constructors — use STL ty
 ---
 
 ## Related Articles
+- [C++ noexcept](/posts/cpp-noexcept/) — why your move constructor should be noexcept.
 - [How to Use Pointers in C++: A Complete Beginner's Guide](/posts/pointers-in-cpp/) — move semantics transfers ownership of heap memory; pointers are how that memory is managed.
 - [Memory Management in C++: Heap vs Stack, new/delete, and How to Prevent Memory Leaks](/posts/memory-management-cpp/) — understanding heap allocation explains why moving is faster than copying.
 - [Smart Pointers in Modern C++: unique_ptr, shared_ptr, and weak_ptr Explained](/posts/smart-pointers-cpp/) — `std::unique_ptr` uses move semantics exclusively; you cannot copy it.

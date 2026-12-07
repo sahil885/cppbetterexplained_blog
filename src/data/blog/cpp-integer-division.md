@@ -167,6 +167,7 @@ int main() {
 
 ## Related Articles
 
+- [C++ static_cast](/posts/cpp-static-cast/) — casting to double for real division.
 - [C++ Modulo Operator (%)](/posts/cpp-modulo-operator/) — the remainder half of division
 - [C++ Type Casting Explained](/posts/cpp-type-casting/) — how static_cast works
 - [C++ Variables and Data Types](/posts/cpp-variables-data-types/) — int vs double, and why it matters

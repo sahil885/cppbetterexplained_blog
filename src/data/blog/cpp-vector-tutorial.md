@@ -1,7 +1,7 @@
 ---
-title: "C++ Vector Tutorial: Complete Guide to std::vector"
-description: "Master std::vector in C++ with this complete guide. Covers declaration, push_back, iteration, resizing, memory layout, and common patterns."
-modDatetime: 2026-08-06T00:00:00Z
+title: "std::vector in C++: A Beginner's Guide with Examples"
+description: "std::vector is C++'s resizable array. How to create one, add elements with push_back, loop over it, access elements safely, and how it grows in memory."
+modDatetime: 2026-12-07T00:00:00Z
 pubDatetime: 2026-04-14T00:00:00Z
 author: "Sahil"
 tags: ["C++", "vector", "STL", "beginner", "arrays", "containers", "tutorial"]
@@ -16,7 +16,7 @@ draft: false
 featured: false
 ---
 
-# C++ Vector Tutorial: The Complete Guide to std::vector for Beginners
+# std::vector in C++: A Beginner's Guide with Examples
 
 If you've been learning C++, you've probably heard that you should use `std::vector` instead of raw arrays. But what exactly _is_ a vector, and how does it work?
 

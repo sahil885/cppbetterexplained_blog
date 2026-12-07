@@ -157,6 +157,7 @@ Use `resize` when you need the elements to exist, and `reserve` when you just wa
 
 ## Related Articles
 
+- [C++ noexcept](/posts/cpp-noexcept/) — why a growing vector copies instead of moves.
 - [How to Insert Into a Vector in C++](/posts/cpp-insert-into-vector/) — insert at any position, plus the iterator invalidation trap.
 - [C++ Vector Tutorial](/posts/cpp-vector-tutorial/) — the complete guide to std::vector
 - [C++ Array vs Vector](/posts/cpp-array-vs-vector/) — when to pick each container
