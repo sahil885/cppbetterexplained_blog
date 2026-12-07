@@ -1,7 +1,7 @@
 ---
-title: "using namespace std: What It Means and Why to Avoid It (C++)"
-description: "What does using namespace std mean in C++? Learn what it does, why experienced developers often avoid it, and how to use namespaces correctly and safely."
-modDatetime: 2026-08-01T00:00:00Z
+title: "What Does using namespace std Mean in C++?"
+description: "using namespace std; lets you write cout instead of std::cout. What std is, why we use using namespace std, why big projects avoid it, and how namespaces work."
+modDatetime: 2026-12-07T00:00:00Z
 pubDatetime: 2026-05-16T00:00:00Z
 author: "Sahil"
 tags: ["C++", "beginner", "namespaces", "tutorial"]
@@ -16,7 +16,7 @@ draft: false
 featured: false
 ---
 
-# using namespace std: What It Means and Why to Avoid It
+# What Does using namespace std Mean in C++?
 
 **`using namespace std;`** tells the compiler to bring every name from the standard library's `std` namespace into the current scope, so you can write `cout` instead of `std::cout`.
 
