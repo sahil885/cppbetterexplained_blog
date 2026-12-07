@@ -169,6 +169,8 @@ The rule of thumb: always use the most restrictive cast that works. `static_cast
 
 ## Related Articles
 
+- [C++ static_cast](/posts/cpp-static-cast/) — the everyday cast, in depth.
+- [C++ reinterpret_cast](/posts/cpp-reinterpret-cast/) — raw memory, and the safer memcpy and bit_cast.
 - [C++ Variables and Data Types: A Complete Beginner's Guide](/posts/cpp-variables-data-types/)
 - [OOP in C++: Inheritance, Encapsulation, and Polymorphism Explained](/posts/oop-in-cpp/)
 - [Virtual Functions and Polymorphism in C++ Explained](/posts/virtual-functions-polymorphism-cpp/)

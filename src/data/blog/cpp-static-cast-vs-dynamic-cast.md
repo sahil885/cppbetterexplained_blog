@@ -182,6 +182,7 @@ If you want inheritance, polymorphism and casting explained properly rather than
 
 ## Related Articles
 
+- [C++ static_cast](/posts/cpp-static-cast/) — every common use of static_cast.
 - [C++ Type Casting Explained](/posts/cpp-type-casting/) — all four named casts.
 - [Virtual Functions and Polymorphism](/posts/virtual-functions-polymorphism-cpp/) — the alternative to downcasting.
 - [C++ Virtual Destructor](/posts/cpp-virtual-destructor/) — why your base class needs one.

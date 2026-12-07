@@ -1,7 +1,7 @@
 ---
-title: "How to Convert String to int in C++: stoi, atoi, and stringstream"
-description: "Learn how to convert a string to int in C++ using stoi, atoi, and stringstream. Includes error handling, examples, and when to use each method safely."
-modDatetime: 2026-09-18T00:00:00Z
+title: "C++ string to int: How to Convert a String to an int (stoi)"
+description: "Convert a string to an int in C++ with std::stoi: int n = std::stoi(\"42\");. Plus what happens with bad input, atoi, stringstream, and which to use."
+modDatetime: 2026-12-07T00:00:00Z
 pubDatetime: 2026-05-23T00:00:00Z
 author: "Sahil"
 tags: ["C++", "beginner", "strings", "tutorial"]

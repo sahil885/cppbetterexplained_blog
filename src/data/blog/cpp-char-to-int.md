@@ -1,6 +1,7 @@
 ---
-title: "C++ char to int Conversion: The Right Way (and the Common Trap)"
-description: "Convert a char to an int in C++ correctly: the ch - '0' trick for digit characters, static_cast for ASCII codes, and stoi for strings, with clear examples."
+title: "C++ char to int: How to Convert a char to an int"
+description: "Convert a char to an int in C++: ch - '0' turns the digit '7' into 7, and static_cast<int>(ch) gives the ASCII code. The common trap, and stoi for strings."
+modDatetime: 2026-12-07T00:00:00Z
 pubDatetime: 2026-06-18T00:00:00Z
 author: "Sahil"
 tags: ["C++", "beginner", "strings", "tutorial"]

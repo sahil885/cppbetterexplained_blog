@@ -398,6 +398,7 @@ The next step is practice. Write small programs that create pointers, pass them 
 ---
 
 ## Related Articles
+- [C++ reinterpret_cast](/posts/cpp-reinterpret-cast/) — looking at the bytes behind a pointer.
 - [Best C++ Books and Resources for Beginners in 2026](/posts/best-cpp-books-resources/) — if you'd rather learn from one structured source than a hundred scattered tutorials, start here.
 - [How Long Does It Take to Learn C++? An Honest Timeline](/posts/how-long-to-learn-cpp/) — what a realistic path from beginner to competent actually looks like.
 - [Smart Pointers in Modern C++: unique_ptr, shared_ptr, and weak_ptr Explained](/posts/smart-pointers-cpp/) — once you understand raw pointers, upgrade to smart pointers to write safer, modern C++.
