@@ -223,6 +223,7 @@ For other common messages, see [C++ error messages explained](/posts/cpp-error-m
 ## Related Articles
 
 - [C++ Error Messages Explained](/posts/cpp-error-messages/) — the most common errors and what they mean.
+- [How to Fix 'this declaration has no storage class or type specifier'](/posts/cpp-no-storage-class-or-type-specifier/) — Visual Studio's wording for code outside a function.
 - [How to Fix 'was not declared in this scope'](/posts/cpp-not-declared-in-this-scope/) — the same problem for variables and functions.
 - [Header Files in C++](/posts/cpp-header-files/) — sharing classes between files.
 - [using namespace std in C++](/posts/cpp-using-namespace-std/) — the missing-`std::` problem in depth.

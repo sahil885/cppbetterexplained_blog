@@ -346,6 +346,11 @@ Another way a program can stop at runtime is `terminate called after throwing an
 | `expected a '{'` (Visual Studio) | A function, namespace or `try` without its braces ([full fix](/posts/cpp-expected-an-opening-brace/)) |
 | `expected a statement` (Visual Studio) | An `else` cut off from its `if` by a stray `;` or missing braces ([full fix](/posts/cpp-expected-a-statement/)) |
 | `expected a ':'` (Visual Studio) | `case 1;`, `default;` or `public` without a colon ([full fix](/posts/cpp-expected-a-colon/)) |
+| `expected an identifier` (Visual Studio) | A keyword or number used as a name, or Windows.h and `std::max` ([full fix](/posts/cpp-expected-an-identifier/)) |
+| `expected a type specifier` (Visual Studio) | A class member like `std::vector<int> v(10);`, or `new` without a type ([full fix](/posts/cpp-expected-a-type-specifier/)) |
+| `this declaration has no storage class or type specifier` (Visual Studio) | Code outside a function, or a class member with no type ([full fix](/posts/cpp-no-storage-class-or-type-specifier/)) |
+| `expression must be a modifiable lvalue` (Visual Studio) | Assigning to a `const`, an array, or inside a `const` function ([full fix](/posts/cpp-expression-must-be-a-modifiable-lvalue/)) |
+| `member is inaccessible` / `C2248` (Visual Studio) | Using a private or protected member from outside the class ([full fix](/posts/cpp-member-is-inaccessible/)) |
 | `does not name a type` | A type used before it's declared, or code outside a function ([full fix](/posts/cpp-does-not-name-a-type/)) |
 | `stray '\342' in program` | Curly quotes or dashes pasted into code ([full fix](/posts/cpp-stray-in-program/)) |
 | `no match for 'operator<<'` | Printing a type with no output operator ([full fix](/posts/cpp-no-match-for-operator/)) |
@@ -399,6 +404,11 @@ Another way a program can stop at runtime is `terminate called after throwing an
 - [Fix 'identifier is undefined'](/posts/cpp-identifier-is-undefined/) — Visual Studio can't find a name.
 - [Fix LNK2019 unresolved external symbol](/posts/cpp-lnk2019-unresolved-external-symbol/) — Visual Studio's linker error.
 - [Fix C4700 uninitialized local variable used](/posts/cpp-uninitialized-local-variable-used/) — reading a variable before setting it.
+- [Fix 'expected an identifier'](/posts/cpp-expected-an-identifier/) — a keyword, number or macro where a name belongs.
+- [Fix 'expected a type specifier'](/posts/cpp-expected-a-type-specifier/) — a value where a type belongs.
+- [Fix 'this declaration has no storage class or type specifier'](/posts/cpp-no-storage-class-or-type-specifier/) — code in the wrong place.
+- [Fix 'expression must be a modifiable lvalue'](/posts/cpp-expression-must-be-a-modifiable-lvalue/) — assigning to something you can't change.
+- [Fix 'member is inaccessible' (C2248)](/posts/cpp-member-is-inaccessible/) — private and protected members.
 
 ---
 

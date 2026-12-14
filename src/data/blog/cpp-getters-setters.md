@@ -198,6 +198,7 @@ If you want classes, objects and OOP explained properly rather than pieced toget
 ## Related Articles
 
 - [C++ Classes and Objects](/posts/cpp-classes-and-objects/) — the foundation this builds on.
+- [How to Fix 'member is inaccessible' (C2248)](/posts/cpp-member-is-inaccessible/) — what happens when main reaches for private data.
 - [The const Keyword in C++](/posts/cpp-const-keyword/) — why const getters matter.
 - [How to Fix 'lvalue required as left operand of assignment'](/posts/cpp-lvalue-required-left-operand/) — what happens if you assign to a getter.
 - [struct vs class in C++](/posts/cpp-struct-vs-class/) — when to skip encapsulation.

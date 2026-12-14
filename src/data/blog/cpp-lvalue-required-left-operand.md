@@ -250,6 +250,7 @@ For other common messages, see [C++ error messages explained](/posts/cpp-error-m
 ## Related Articles
 
 - [C++ Error Messages Explained](/posts/cpp-error-messages/) — the most common errors and what they mean.
+- [How to Fix 'expression must be a modifiable lvalue'](/posts/cpp-expression-must-be-a-modifiable-lvalue/) — Visual Studio's version of this error.
 - [C++ Conditionals Tutorial](/posts/cpp-conditionals-tutorial/) — if, else and the comparison operators.
 - [The Modulo Operator in C++](/posts/cpp-modulo-operator/) — checking for even and odd numbers.
 - [Getters and Setters in C++](/posts/cpp-getters-setters/) — changing an object's data the right way.

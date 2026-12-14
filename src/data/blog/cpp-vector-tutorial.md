@@ -711,6 +711,7 @@ If you're looking to go deeper with C++, the **C++ Better Explained Ebook** is p
 ## Related Articles
 
 - [How to Insert Into a Vector in C++](/posts/cpp-insert-into-vector/) — insert at any position, plus the iterator invalidation trap.
+- [How to Fix 'expected a type specifier'](/posts/cpp-expected-a-type-specifier/) — why `std::vector<int> v(10);` fails inside a class.
 - [How to Reverse a Vector in C++](/posts/cpp-reverse-vector/) — std::reverse, reverse iterators and looping backwards safely.
 - [Best C++ Books and Resources for Beginners in 2026](/posts/best-cpp-books-resources/) — if you'd rather learn from one structured source than a hundred scattered tutorials, start here.
 - [C++ Array Length: How to Get the Size of an Array](/posts/cpp-array-size/) — the sizeof trick, std::size, and why an array forgets its length inside a function.
