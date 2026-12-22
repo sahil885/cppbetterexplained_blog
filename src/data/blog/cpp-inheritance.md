@@ -231,6 +231,7 @@ int main() {
 ## Related Articles
 
 - [OOP in C++: Inheritance, Encapsulation, and Polymorphism Explained](/posts/oop-in-cpp/)
+- [How to Fix 'not a class or struct name'](/posts/cpp-not-a-class-or-struct-name/) — when C++ can't find the base class.
 - [C++ Classes and Objects: A Beginner's Guide to OOP](/posts/cpp-classes-and-objects/)
 - [Virtual Functions and Polymorphism in C++ Explained](/posts/virtual-functions-polymorphism-cpp/)
 - [C++ Constructors and Destructors Explained](/posts/cpp-constructors-destructors/)

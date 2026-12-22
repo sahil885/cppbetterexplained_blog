@@ -281,6 +281,7 @@ If `A.h` includes `B.h` and `B.h` includes `A.h`, you have a circular dependency
 ## Related Articles
 
 - [C++ Namespace Tutorial](/posts/cpp-namespace-tutorial/) — why `using namespace std` in headers is harmful
+- [C++ Include Guards](/posts/cpp-include-guards/) — `#pragma once` vs `#ifndef`, and the errors they fix.
 - [C++ Functions Tutorial](/posts/cpp-functions-tutorial/) — declarations vs definitions
 - [C++ Classes and Objects](/posts/cpp-classes-and-objects/) — class definitions live in headers
 - [C++ Error Messages Explained](/posts/cpp-error-messages/) — fixing "undefined reference" and "redefinition" errors

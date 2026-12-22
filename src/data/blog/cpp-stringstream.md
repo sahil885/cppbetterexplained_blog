@@ -243,6 +243,7 @@ Use `istringstream` when you're only reading, `ostringstream` when you're only w
 ## Related Articles
 
 - [How to Read a File Line by Line in C++](/posts/cpp-read-file-line-by-line/) — the ifstream + getline pattern, done correctly.
+- [How to Fix 'incomplete type is not allowed'](/posts/cpp-incomplete-type-is-not-allowed/) — usually a missing `#include <sstream>`.
 - [C++ String Handling: Everything You Need to Know](/posts/cpp-string-handling/)
 - [C++ int to string Conversion: 4 Simple Methods](/posts/cpp-int-to-string/)
 - [C++ String to int Conversion](/posts/cpp-string-to-int/)

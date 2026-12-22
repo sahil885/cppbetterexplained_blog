@@ -238,6 +238,7 @@ For other common messages, see [C++ error messages explained](/posts/cpp-error-m
 ## Related Articles
 
 - [C++ Error Messages Explained](/posts/cpp-error-messages/) — the most common errors and what they mean.
+- [How to Fix 'no default constructor exists for class'](/posts/cpp-no-default-constructor-exists/) — Visual Studio's message for a missing constructor.
 - [Function Overloading in C++](/posts/cpp-function-overloading/) — how C++ picks between versions.
 - [How to Fix 'too few arguments in function call'](/posts/cpp-too-few-arguments-in-function-call/) — the wrong number of arguments.
 - [Constructors and Destructors](/posts/cpp-constructors-destructors/) — writing the constructors you need.
