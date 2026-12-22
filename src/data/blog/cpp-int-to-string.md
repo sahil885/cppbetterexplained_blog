@@ -327,6 +327,7 @@ string s = "Number: " + to_string(n);  // Correct
 ## Related Articles
 
 - [C++ Variables and Data Types](/posts/cpp-variables-data-types/) — the types you'll be converting between
+- [stoi vs atoi in C++](/posts/cpp-stoi-vs-atoi/) — what each one does with bad input.
 - [C++ String Handling](/posts/cpp-string-handling/) — more string operations beyond conversion
 - [C++ User Input with cin](/posts/cpp-cin-user-input/) — getting strings from the keyboard to convert
 - [C++ Exception Handling](/posts/exception-handling-cpp/) — properly handling stoi failures

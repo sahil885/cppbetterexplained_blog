@@ -315,6 +315,7 @@ Timer t3;            // 0:00:00
 ## Related Articles
 
 - [C++ Classes and Objects](/posts/cpp-classes-and-objects/) — classes, members, and access control
+- [How to Fix 'no default constructor exists for class'](/posts/cpp-no-default-constructor-exists/) — what happens when an object is created without its arguments.
 - [OOP in C++](/posts/oop-in-cpp/) — inheritance and constructor chaining
 - [C++ Stack vs Heap](/posts/cpp-stack-vs-heap/) — when constructors and destructors run
 - [Smart Pointers in C++](/posts/smart-pointers-cpp/) — RAII applied to memory management

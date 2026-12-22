@@ -212,4 +212,5 @@ For other common messages, see [C++ error messages explained](/posts/cpp-error-m
 - [How to Fix Expected '}' at End of Input](/posts/cpp-expected-brace-at-end-of-input/) — when a brace is missing instead.
 - [How to Fix 'expected an expression'](/posts/cpp-expected-an-expression/) — Visual Studio's other common syntax error.
 - [How to Fix 'does not name a type'](/posts/cpp-does-not-name-a-type/) — GCC's message for code outside a function.
+- [How to Fix 'this declaration has no storage class or type specifier'](/posts/cpp-no-storage-class-or-type-specifier/) — Visual Studio's message for an assignment outside a function.
 - [C++ Functions Tutorial](/posts/cpp-functions-tutorial/) — where your code is allowed to go.

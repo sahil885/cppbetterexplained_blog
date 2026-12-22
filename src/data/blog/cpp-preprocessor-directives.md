@@ -299,6 +299,8 @@ These are genuinely useful for logging — `__FILE__` and `__LINE__` let an erro
 ## Related Articles
 
 - [C++ Header Files Explained](/posts/cpp-header-files/) — where include guards live
+- [C++ Include Guards](/posts/cpp-include-guards/) — `#pragma once` vs `#ifndef`, and the errors they fix.
+- [How to Fix 'expected an identifier'](/posts/cpp-expected-an-identifier/) — when a #define replaces a name, including Windows.h and std::max.
 - [The const Keyword in C++](/posts/cpp-const-keyword/) — the modern replacement for `#define` constants
 - [const vs constexpr in C++](/posts/cpp-const-vs-constexpr/) — compile-time constants done right
 - [Understanding C++ Error Messages](/posts/cpp-error-messages/) — decoding what the compiler tells you

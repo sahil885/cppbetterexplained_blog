@@ -201,6 +201,7 @@ Use an initializer list whenever you can — it's more efficient and it's the on
 ## Related Articles
 
 - [C++ Classes and Objects: A Beginner's Guide to OOP](/posts/cpp-classes-and-objects/)
+- [How to Fix 'no default constructor exists for class'](/posts/cpp-no-default-constructor-exists/) — the error an initializer list solves.
 - [C++ Constructors and Destructors Explained](/posts/cpp-constructors-destructors/)
 - [C++ Const vs Constexpr: What's the Difference?](/posts/cpp-const-vs-constexpr/)
 - [OOP in C++: Inheritance, Encapsulation, and Polymorphism Explained](/posts/oop-in-cpp/)

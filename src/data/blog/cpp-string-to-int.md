@@ -215,6 +215,7 @@ This is a pattern you'll use constantly when writing interactive C++ programs.
 ## Related Articles
 
 - [How to Check if a String Is a Number in C++](/posts/cpp-string-is-number/) — validate input before converting it.
+- [stoi vs atoi in C++](/posts/cpp-stoi-vs-atoi/) — what each one does with bad input.
 - [C++ int to String Conversion: to_string, stringstream, and More](/posts/cpp-int-to-string/)
 - [C++ String Handling: Everything a Beginner Needs to Know](/posts/cpp-string-handling/)
 - [C++ User Input with cin: Reading from the Keyboard](/posts/cpp-cin-user-input/)

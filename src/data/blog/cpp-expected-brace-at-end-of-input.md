@@ -1,7 +1,8 @@
 ---
-title: "How to Fix Expected '}' at End of Input in C++"
-description: "Fix expected '}' at end of input in C++: find the unclosed brace in a function, loop, if, class or header file. With GCC, Clang and Visual Studio messages."
+title: "C++ Expected a '}' Error: Fix Expected '}' at End of Input"
+description: "Fix expected a '}' (Visual Studio) and expected '}' at end of input (GCC) in C++: find the unclosed brace in a function, loop, if, class or header file."
 pubDatetime: 2026-10-27T00:00:00Z
+modDatetime: 2026-12-14T00:00:00Z
 author: "Sahil"
 tags: ["C++", "beginner", "errors", "debugging"]
 draft: false
@@ -18,7 +19,7 @@ faqSchema:
     answer: "It's the opposite problem: there's one } too many, so the compiler finds a closing brace where it expected a new declaration. Delete the extra }. Clang calls this an extraneous closing brace."
 ---
 
-# How to Fix "expected ‘}’ at end of input" in C++
+# C++ Expected a ‘}’ Error: Fix Expected ‘}’ at End of Input
 
 **Short answer:** a `{` in your file never got its closing `}`, and the compiler reached the end of the file still waiting for it. The error points at the last line, but the missing brace is earlier, usually at the end of a function, loop or `if` block. The **note** under the error points to the `{` that was never closed.
 

@@ -188,6 +188,7 @@ If you want strings, input handling and the STL explained properly rather than l
 ## Related Articles
 
 - [C++ Input Validation: Handling Bad cin Input](/posts/cpp-input-validation/) — the retry loop this belongs in.
+- [stoi vs atoi in C++](/posts/cpp-stoi-vs-atoi/) — which one tells you the text wasn't a number.
 - [How to Convert a String to an int in C++](/posts/cpp-string-to-int/) — once you know it is a number.
 - [How to Trim Whitespace from a String in C++](/posts/cpp-trim-string/) — clean the input before validating.
 - [C++ stringstream Explained](/posts/cpp-stringstream/) — the parsing tool used above.
